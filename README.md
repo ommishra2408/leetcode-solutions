@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3871-count-commas-in-range-ii](https://github.com/ommishra2408/leetcode-solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/ommishra2408/leetcode-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/ommishra2408/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/ommishra2408/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0067-add-binary](https://github.com/ommishra2408/leetcode-solutions/tree/master/0067-add-binary) |
 | [1929-concatenation-of-array](https://github.com/ommishra2408/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/ommishra2408/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/ommishra2408/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1768-merge-strings-alternately](https://github.com/ommishra2408/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [2351-first-letter-to-appear-twice](https://github.com/ommishra2408/leetcode-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ommishra2408/leetcode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/ommishra2408/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
